@@ -1,0 +1,5 @@
+# 仅重建本地扩展库时需要。测试环境为 Python 3.12。
+pypdfium2==5.13.0
+python-docx==1.2.0
+openpyxl==3.1.5
+lxml==6.1.1
